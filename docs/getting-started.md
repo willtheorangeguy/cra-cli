@@ -6,7 +6,7 @@ This guide takes you from installation to a profile whose contribution room refl
 
 | Requirement | Minimum version | Check with |
 | --- | --- | --- |
-| Node.js | 20 | `node --version` |
+| Node.js for npm installs | 22.22.2+ on 22.x or 24.15.0+ on 24.x | `node --version` |
 
 npm is installed with Node.js. Check it with `npm --version`.
 
@@ -16,7 +16,7 @@ npm is installed with Node.js. Check it with `npm --version`.
 npm install -g @willtheorangeguy/cra-cli
 ```
 
-Other installation options are covered in [Installation](installation.md).
+For a standalone download with its own runtime, see [Installation](installation.md#install).
 
 ## First run
 

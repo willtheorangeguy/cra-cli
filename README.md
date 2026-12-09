@@ -35,12 +35,16 @@
 
 ## Installation
 
+Download the standalone executable for your operating system and CPU from [GitHub Releases](https://github.com/willtheorangeguy/cra-cli/releases). Rename it to `cra-cli.exe` on Windows or `cra-cli` on Linux and macOS, and put it in a directory on your `PATH`. On Linux and macOS, run `chmod +x cra-cli` to make the download executable. The standalone download includes its runtime.
+
+You can also install with npm:
+
 ```bash
 npm install -g @willtheorangeguy/cra-cli
 cra-cli
 ```
 
-Requires Node.js 20 or higher. See the [installation guide](https://williamvdg.me/cra-cli/installation/) to run from source instead.
+For npm or source installs, use Node.js 22.22.2+ on the 22.x line or 24.15.0+ on the 24.x line. See the [installation guide](https://williamvdg.me/cra-cli/installation/) for all install methods.
 
 ## Usage
 

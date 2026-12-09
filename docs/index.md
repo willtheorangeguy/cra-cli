@@ -1,6 +1,6 @@
 # CRA CLI
 
-CRA CLI is an interactive Node.js tool for tracking TFSA and FHSA contributions and calculating available contribution room from your transaction history.
+CRA CLI is an interactive terminal tool for tracking TFSA and FHSA contributions and calculating available contribution room from your transaction history.
 
 ## Key features
 
@@ -17,7 +17,7 @@ npm install -g @willtheorangeguy/cra-cli
 cra-cli
 ```
 
-See [Getting started](getting-started.md) for the first-run walkthrough.
+See [Installation](installation.md) for standalone downloads and [Getting started](getting-started.md) for the first-run walkthrough.
 
 ## Where to next
 
@@ -25,7 +25,7 @@ See [Getting started](getting-started.md) for the first-run walkthrough.
 
 [:material-rocket-launch: **Getting started**<br>Set up a profile and enter your history](getting-started.md){ .wt-card }
 
-[:material-download: **Installation**<br>Install from npm or run from source](installation.md){ .wt-card }
+[:material-download: **Installation**<br>Download an executable, install from npm, or run from source](installation.md){ .wt-card }
 
 [:material-tune: **Configuration**<br>Profile settings and local data](configuration.md){ .wt-card }
 

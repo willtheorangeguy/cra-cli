@@ -24,7 +24,9 @@ year. Check the date on the transaction; entering the wrong one shifts that by a
 
 ## `cra-cli: command not found`
 
-**Installed globally:** confirm the install and that npm's global bin is on your `PATH`.
+For a standalone download, check that you named the executable `cra-cli.exe` on Windows or `cra-cli` on Linux and macOS. Put it in a directory on your `PATH`. On Linux and macOS, run `chmod +x cra-cli` if the shell reports a permission error.
+
+For an npm install, confirm the global install and check that npm's global executable directory is on your `PATH`.
 
 **Running from source:** install dependencies and link the CLI.
 
@@ -52,8 +54,7 @@ ensure the command points to the checkout you rebuilt.
 
 ## Node version errors
 
-Node 20 or higher. The codebase targets ES2022 with ES modules, and CI builds against 20.x
-and 22.x. Older versions may fail on module resolution rather than with a clear message.
+For npm and source installs, use Node.js 22.22.2+ on the 22.x line or 24.15.0+ on the 24.x line. The standalone downloads include their runtime.
 
 ## I reset an account by mistake
 

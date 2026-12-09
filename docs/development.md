@@ -17,7 +17,7 @@ npm link             # put the local build on PATH as cra-cli
 | Concern | Choice |
 | --- | --- |
 | Language | TypeScript, ES2022, strict mode |
-| Runtime | Node.js 20+, ES modules |
+| Runtime | Node.js 22.22.2+ on 22.x or 24.15.0+ on 24.x, ES modules |
 | Prompts | Inquirer.js |
 | Output | Chalk and cli-table3 |
 | Tests | Vitest |
@@ -46,7 +46,6 @@ This is currently outstanding — the table stops at 2025. See [Roadmap](./roadm
 
 ## CI
 
-- **CI** — builds and tests on Node 20.x and 22.x, for every push and pull request.
-- **Release** — triggered by publishing a GitHub release; runs tests, then publishes to
-  npm with provenance.
+- **CI** builds and tests on Node 22.x and 24.x for every push and pull request.
+- **Release** runs when you publish a GitHub release. It publishes to npm and GitHub Packages and attaches standalone executables. See [CI/CD](ci-cd.md) for details.
 - **Dependabot** — weekly npm and Actions updates, ignoring patch versions.

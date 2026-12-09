@@ -22,8 +22,6 @@
 
 ### `cra-cli: command not found`
 
-**Cause.** The global npm executable directory is not on your `PATH`, or the package has not been installed globally.
-
-**Fix.** Install the package globally with `npm install -g @willtheorangeguy/cra-cli`, or link the source checkout.
+Check whether the executable is in a directory on your `PATH`. See [Troubleshooting](troubleshooting.md#cra-cli-command-not-found) for your install method.
 
 {{ support() }}
