@@ -1,6 +1,6 @@
 {
   "name": "@willtheorangeguy/cra-cli",
-  "version": "1.0.0",
+  "version": "1.1.0",
   "description": "CLI tool for tracking TFSA and FHSA contributions and calculating contribution room based on CRA rules",
   "main": "dist/index.js",
   "bin": {
