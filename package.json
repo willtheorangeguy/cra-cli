@@ -46,7 +46,7 @@
     "cli-table3": "^0.6.5",
     "date-fns": "^4.4.0",
     "inquirer": "^16.0.1",
-    "typescript": "^5.9.3",
+    "typescript": "^7.1.2",
     "uuid": "^14.0.0"
   },
   "devDependencies": {
